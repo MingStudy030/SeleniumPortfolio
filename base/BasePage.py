@@ -1,6 +1,8 @@
 import os
 import time
 from selenium.webdriver.common.by import By
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
 
 waitTime = 10
 BASE_DIR = os.getcwd()
@@ -71,3 +73,12 @@ class BasePage:
         :return:
         """
         assert result == expected, "예상 텍스트(Expected) : " + expected + "\n 실제 텍스트(result) : " + result
+
+    # 요소가 화면에 나타날 때까지 지정한 시간만큼 대기하는 함수
+    def web_driver_wait(self, by_selector, locator):
+        try:
+            WebDriverWait(self.driver, 10).until(
+                EC.presence_of_element_located((by_selector, locator))
+            )
+        except TimeoutException:
+            self.write_log(locator, "The element was not found in time")
