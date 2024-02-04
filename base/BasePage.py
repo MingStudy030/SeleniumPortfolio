@@ -71,4 +71,3 @@ class BasePage:
         :return:
         """
         assert result == expected, "예상 텍스트(Expected) : " + expected + "\n 실제 텍스트(result) : " + result
-        # 변경사항
