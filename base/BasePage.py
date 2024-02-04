@@ -3,6 +3,7 @@ import time
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
+from selenium.common.exceptions import *
 
 waitTime = 10
 BASE_DIR = os.getcwd()
@@ -81,4 +82,4 @@ class BasePage:
                 EC.presence_of_element_located((by_selector, locator))
             )
         except TimeoutException:
-            self.write_log(locator, "The element was not found in time")
+            print(f"{locator} is not found")
