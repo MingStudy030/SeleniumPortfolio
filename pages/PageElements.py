@@ -1,0 +1,8 @@
+sign_in_button = '//a[contains(text(), "Sign In")]'
+first_close_modal = '//button[contains(text(), "don’t show this for the next 24 hours")]'
+cookie_button = '//button[@id="onetrust-accept-btn-handler"]'
+email_input_field = '//input[@placeholder="Email"]'
+password_input_field = '//input[@placeholder="Password"]'
+login_button = '//button[@id="btn-signin"]'
+ds_main_logo = '//img[@alt="DROPSHIPPING"]'
+find_product_menu = '//li[@class="find-products"]'
