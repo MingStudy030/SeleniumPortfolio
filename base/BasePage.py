@@ -44,7 +44,7 @@ class BasePage:
         
     # 요소를 클릭하는 메서드
     def click_element(self, locator):
-        self.driver.implicitly_wait(waitTime)d
+        self.driver.implicitly_wait(waitTime)
         try:
             element = self.driver.find_element(by=By.XPATH, value=locator)
             self.highlight(element, 0.1, "#FF0000", 5)

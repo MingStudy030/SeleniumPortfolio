@@ -11,15 +11,17 @@ import pages.PageElements as pe
 import time
 import base64
 
-chrome_options = Options()
-chrome_options.add_experimental_option("detach", True)
+options = Options()
+options.add_argument("--start-maximized")  # 창 최대화
 
-driver = webdriver.Chrome(options=chrome_options)
+# chrome_options.add_experimental_option("detach", True)
+
+
+driver = webdriver.Chrome(options=options)
 BasePage = BasePage(driver)
 
-# 네이버 페이지로 이동
+# 패션고 페이지로 이동
 driver.get(config.base_url)
-driver.maximize_window()
 
 # 웹 페이지가 로드될 때까지 기다리는 것이 좋습니다.
 driver.implicitly_wait(5)
