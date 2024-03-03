@@ -21,10 +21,10 @@ driver = webdriver.Chrome(options=options)
 BasePage = BasePage(driver)
 
 # 패션고 페이지로 이동
-driver.get(config.base_url)
+driver.get(config.BASE_URL)
 
 # 웹 페이지가 로드될 때까지 기다리는 것이 좋습니다.
-driver.implicitly_wait(5)
+# driver.implicitly_wait(5)
 
 # 쿠키 버튼 클릭
 BasePage.click_element(pe.cookie_button)
@@ -34,9 +34,9 @@ BasePage.click_element(pe.first_close_modal)
 
 BasePage.click_element(pe.sign_in_button)
 
-decoded_password = base64.b64decode(config.password).decode('utf-8')
+decoded_password = base64.b64decode(config.PASSWORD).decode('utf-8')
 
-BasePage.input_element(pe.email_input_field, config.email)
+BasePage.input_element(pe.email_input_field, config.EMAIL)
 BasePage.input_element(pe.password_input_field, decoded_password)
 BasePage.click_element(pe.login_button)
 

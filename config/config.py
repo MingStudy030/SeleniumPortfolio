@@ -1,3 +1,3 @@
-base_url = "https://ds.fashiongo.net/"
-email = "minreal01@yopmail.com"
-password = "TWlucmVhbDAxIQ=="  # base 64
+BASE_URL = "https://ds.fashiongo.net/"
+EMAIL = "minreal01@yopmail.com"
+PASSWORD = "TWlucmVhbDAxIQ=="
